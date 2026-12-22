@@ -29,8 +29,8 @@ jobs:
         # サプライチェーン攻撃対策として完全なコミットSHAでピン留め (v0.36.0)
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
-          # 汚染版(v0.69.4〜0.69.6)を除外し、全員で同一の安全なバージョンを固定利用
-          version: 'v0.77.0'
+          # 汚染版(v0.69.4〜0.69.6)を除外し、チームで統一した安全なバージョンを固定利用
+          version: 'v0.76.1'
           scan-type: 'image'
           image-ref: 'trivy-test-image:${{ github.sha }}'
           format: 'json'
